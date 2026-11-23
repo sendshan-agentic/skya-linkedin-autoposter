@@ -125,5 +125,12 @@
     "opening": "A 2-million-token context window isn't just a technical benchmark.\n\nIt is the end of high-level brand summaries.\n\nOpenAI introduced Astra Pro with a 2M token context window, alongside upgraded tool-use capabilities, multi-step reasoning, and code generation.\n\nTo put 2 million tokens into perspective",
     "pillar": "news",
     "date": "2026-11-20"
+  },
+  {
+    "title": "The Geopolitics of AI Answers: When US Models Rewrite Your Global Brand",
+    "hook": "AI accuracy: AI models blend a brand's real facts with a competitor's in the same answer",
+    "opening": "Most brands assume that expanding into new international markets is just a matter of localization and marketing spend. But today, a major portion of global cross-border vetting happens entirely inside US-built AI engines like ChatGPT, Claude, and Perplexity. When an enterprise buyer in Delhi or Lond",
+    "pillar": "geopolitics",
+    "date": "2026-11-23"
   }
 ]
