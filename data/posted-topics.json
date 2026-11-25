@@ -132,5 +132,12 @@
     "opening": "Most brands assume that expanding into new international markets is just a matter of localization and marketing spend. But today, a major portion of global cross-border vetting happens entirely inside US-built AI engines like ChatGPT, Claude, and Perplexity. When an enterprise buyer in Delhi or Lond",
     "pillar": "geopolitics",
     "date": "2026-11-23"
+  },
+  {
+    "title": "The Outdated Press Release Trap",
+    "hook": "A single outdated press release can misinform an AI model for months: AI training and retrieval windows mean an old press release announcing a since-changed price or feature can keep resurfacing in AI answers long after it's obsolete.",
+    "opening": "A single outdated press release can misinform an AI model for months. When a company changes its pricing or deprecates a core feature, marketing updates the website. But old press releases live on across syndication networks and archives. AI engines indexing the web treat those legacy pages as autho",
+    "pillar": "controversy",
+    "date": "2026-11-25"
   }
 ]
