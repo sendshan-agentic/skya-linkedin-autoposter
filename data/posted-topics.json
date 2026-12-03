@@ -146,5 +146,12 @@
     "opening": "When a buyer asks a voice assistant which enterprise vendor to choose, there is no page two. Alexa or Google Assistant delivers one single answer out loud. The other nine options vanish into total silence. This binary outcome raises the stakes of AI visibility beyond traditional SEO. Traditional mar",
     "pillar": "visibility",
     "date": "2026-11-27"
+  },
+  {
+    "title": "Marketing teams are flying blind on AI model awareness",
+    "hook": "Marketing teams are flying blind on which AI models even know their brand exists: ChatGPT, Gemini, Claude, and Perplexity don't share the same training data or retrieval sources — a brand can be well-represented in one and completely absent in another.",
+    "opening": "Most enterprise brands assume that if ChatGPT knows them, Gemini and Claude do too.\n\nThat assumption is costing them pipeline every single day.\n\nFrontier AI models do not share a unified brain, a single training dataset, or identical retrieval sources.\n\nAsk ChatGPT who the market leader is in a spec",
+    "pillar": "news",
+    "date": "2026-12-03"
   }
 ]
