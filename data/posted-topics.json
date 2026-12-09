@@ -153,5 +153,12 @@
     "opening": "Most enterprise brands assume that if ChatGPT knows them, Gemini and Claude do too.\n\nThat assumption is costing them pipeline every single day.\n\nFrontier AI models do not share a unified brain, a single training dataset, or identical retrieval sources.\n\nAsk ChatGPT who the market leader is in a spec",
     "pillar": "news",
     "date": "2026-12-03"
+  },
+  {
+    "title": "The Invisible Storefront: When AI Shopping Agents Complete Purchases Without a Click",
+    "hook": "Agentic Commerce",
+    "opening": "As agentic AI shopping features roll out, a bot may compare, choose, and even purchase on a buyer's behalf. This changes the entire digital landscape for enterprise brands. Your true storefront is no longer your own website. It lives inside someone else's AI model. When an AI shopping agent executes",
+    "pillar": "geopolitics",
+    "date": "2026-12-09"
   }
 ]
