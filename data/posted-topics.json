@@ -160,5 +160,12 @@
     "opening": "As agentic AI shopping features roll out, a bot may compare, choose, and even purchase on a buyer's behalf. This changes the entire digital landscape for enterprise brands. Your true storefront is no longer your own website. It lives inside someone else's AI model. When an AI shopping agent executes",
     "pillar": "geopolitics",
     "date": "2026-12-09"
+  },
+  {
+    "title": "Who Owns the AI Pricing Hallucination?",
+    "hook": "[AI Accuracy] AI engines hallucinate pricing and features for real companies: ChatGPT and Gemini often cite outdated pricing pages, deprecated features, or specs that no longer exist — and the business has no idea until a lost customer mentions it.",
+    "opening": "Your enterprise updated its pricing six months ago.\n\nYet today, ChatGPT and Gemini are still quoting your deprecated tier, promising features you sunset last year, and citing specs that do not exist.\n\nThe real issue?\n\nYou will never know until a lost prospect casually brings it up in an exit intervi",
+    "pillar": "controversy",
+    "date": "2026-12-11"
   }
 ]
