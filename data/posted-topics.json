@@ -174,5 +174,12 @@
     "opening": "A high-intent enterprise buyer opens ChatGPT and asks a direct question about your product.\n\nThe response does not explain your features.\nIt does not summarize your platform's strengths.\n\nInstead, the model recommends your top competitor.\n\nThis is silent competitive displacement.\nAnd your traditiona",
     "pillar": "visibility",
     "date": "2026-12-14"
+  },
+  {
+    "title": "The Synthetic Discovery Call",
+    "hook": "[B2B Buying Behavior] Enterprise buyers now vet vendors through an AI chat before a sales call",
+    "opening": "Before a prospect ever talks to your account executive, they have already finished their first interview with your company.\n\nExcept your sales team was never in the room.\n\nEnterprise buyers are increasingly vetting vendors inside an AI chat before booking a sales call.\n\nThey open ChatGPT.\nThey ask a",
+    "pillar": "news",
+    "date": "2026-12-16"
   }
 ]
